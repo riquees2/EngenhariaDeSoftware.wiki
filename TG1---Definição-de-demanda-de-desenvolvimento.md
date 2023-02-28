@@ -38,7 +38,8 @@
 
 **8. Avalie os riscos (da não entrega, de falha e de desenvolvimento)**
 
-     Fraca análise de mercado - Plano de negócios;
-     Falha na comunicação com o hotel parceiro - Falha na ponte usuário/hotel
-     Roubo de dados;
-     Falha no servidor;
+     Falha na comunicação com o hotel parceiro - Falha na ponte usuário/hotel;
+     Insatisfação do cliente;
+     Perda de dinheiro/tempo;
+     Perder a possível oportunidade;
+     Ficar mal vistos pelo feedback negativo no histórico;
