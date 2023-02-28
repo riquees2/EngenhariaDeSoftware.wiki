@@ -38,8 +38,6 @@
 
 **8. Avalie os riscos (da não entrega, de falha e de desenvolvimento)**
 
-     Crise econômica;
-     Nova pandemia ou agravamento da atual situação;
      Fraca análise de mercado - Plano de negócios;
      Falha na comunicação com o hotel parceiro - Falha na ponte usuário/hotel
      Roubo de dados;
