@@ -17,7 +17,7 @@ Técnica Caixa-Preta:
 
 **Casos de Teste**
 
-![image](https://github.com/riquees2/EngenhariaDeSoftware/assets/83054031/53482be7-b861-46ea-b104-f66b39eae6b2)
+![image](https://github.com/riquees2/EngenhariaDeSoftware/assets/83054031/3b4565ac-cdd0-446e-9b51-a17e0db181a4)
 
 Onde:<br />
 Entrada = mtInValorMedicao;<br />
